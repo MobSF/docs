@@ -68,7 +68,7 @@ PostgreSQL is configured only if the required environment variables are set; oth
 ### Android
 - **`MOBSF_ANALYZER_IDENTIFIER`**: Android Debug Bridge (adb) compatible device identifier. Optional from v4.6.0 when only one Android device is online.
 - **`ADB_SERVER_SOCKET`**: Use an ADB server outside the container, for example `tcp:host.docker.internal:5037`, so MobSF in Docker can reach USB devices on the host. Only use it with a firewall-restricted ADB server.
-- **`MOBSF_EXTENDED_ADB_COMMANDS`**: Enables non-`shell` ADB subcommands (such as `push`, `pull`, `forward`, `connect`, etc.) in the Android Dynamic Analyzer shell console and `/api/v1/android/adb_command` when set to `1` (disabled by default from v4.7.2; only `shell <cmd>` is permitted unless enabled). Only enable in trusted local environments, as host-side ADB subcommands can read or write files on the MobSF host.
+- **`MOBSF_EXTENDED_ADB_COMMANDS`**: Enables non-`shell` ADB subcommands (such as `push`, `pull`, `forward`, `connect`, etc.) in the Android Dynamic Analyzer shell console and `/api/v1/android/adb_command` when set to `1` (disabled by default from v4.7.2; only `shell <cmd>` is permitted unless enabled).
 
 ### Jailbroken iOS device
 Use these when targeting a **physical jailbroken iOS device** reachable over SSH (USB port forwarding or Wi‑Fi), instead of Corellium.
