@@ -88,7 +88,7 @@ Query `tools/list` on `/mcp` for the complete list of tool names, descriptions, 
 ### Server Environment Variables
 
 - **`MOBSF_MCP_ENABLED`**: Enables or disables the embedded `/mcp` endpoint (default: `1`). Set to `0` to disable (`/mcp` returns `404`).
-- **`MOBSF_MCP_ALLOWED_ORIGINS`**: Optional comma-separated list of additional `Origin` values allowed to call `/mcp` (for example, `https://inspector.example.com`). By default, requests without an `Origin` header, requests from `localhost` / `127.0.0.1` / `[::1]`, and same-host origins are allowed.
+- **`MOBSF_MCP_ALLOWED_ORIGINS`**: Optional comma-separated list of additional `Origin` values allowed to call `/mcp` (for example, `https://inspector.example.com`). By default, requests without an `Origin` header and requests from `localhost` / `127.0.0.1` / `[::1]` are allowed.
 
 ### Stdio Bridge Environment Variables
 

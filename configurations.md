@@ -42,7 +42,7 @@ PostgreSQL is configured only if the required environment variables are set; oth
 
 ## MCP Server
 - **`MOBSF_MCP_ENABLED`**: Enables the embedded Streamable HTTP MCP server at `/mcp` when set to `1` (default: `1`). Set to `0` to disable.
-- **`MOBSF_MCP_ALLOWED_ORIGINS`**: Comma-separated list of additional `Origin` URLs permitted to access `/mcp` beyond `localhost`/`127.0.0.1`/`[::1]` and same-host requests.
+- **`MOBSF_MCP_ALLOWED_ORIGINS`**: Comma-separated list of additional `Origin` URLs permitted to access `/mcp` beyond `localhost`/`127.0.0.1`/`[::1]`.
 - **`MOBSF_URL`**: Base URL used by the `mobsf-mcp` stdio bridge CLI (default: `http://127.0.0.1:8000`).
 - **`MOBSF_MCP_TIMEOUT`**: HTTP timeout in seconds for the `mobsf-mcp` stdio bridge CLI (default: `300`).
 
