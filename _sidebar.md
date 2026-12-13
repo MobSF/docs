@@ -4,6 +4,7 @@
 * [Dynamic Analyzer](dynamic_analyzer_docker.md)
 * [Docker Options](docker_options.md)
 * [Configurations](configurations.md)
+* [MCP Server](mcp.md)
 * [Extras](extras.md)
 * [Develop](develop.md)
 * [SSO](sso.md)
